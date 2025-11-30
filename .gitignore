@@ -1,3 +1,7 @@
 docker-compose.yaml
 
 **/.env
+
+**/.idea
+
+**/.code
